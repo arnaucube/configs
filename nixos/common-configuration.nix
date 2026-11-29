@@ -103,6 +103,7 @@
     neovim
     vim-full
     alacritty
+    foot
     kitty
 
     # Documents and file management
@@ -126,6 +127,7 @@
     gimp
     calibre
     tauon
+    feishin
     jellyfin-tui
     kdePackages.kdenlive
     libreoffice-qt6
@@ -135,7 +137,7 @@
     # Browsers
     firefox
     qutebrowser
-    chromium
+    #chromium
 
     # Development
     texlive.combined.scheme-full

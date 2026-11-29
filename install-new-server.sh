@@ -76,6 +76,10 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 apt install build-essential -y
 apt install pkg-config libssl-dev -y
 
+# install Lean4
+curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+source $HOME/.elan/env
+
 # btop
 # wget https://github.com/aristocratos/btop/releases/download/v1.3.0/btop-x86_64-linux-musl.tbz
 # tar -xjf btop-x86_64-linux-musl.tbz

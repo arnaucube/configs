@@ -14,6 +14,9 @@ cp ~/.config/sway/status.sh ./sway/status.sh
 mkdir -p alacritty
 cp ~/.config/alacritty/alacritty.toml ./alacritty/alacritty.toml
 
+cp ~/.config/foot/foot.ini ./foot.ini
+
 mkdir -p bin
 cp ~/bin/box ./bin/box
 cp ~/bin/box_profiles.sh ./bin/box_profiles.sh
+

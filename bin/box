@@ -304,6 +304,22 @@ export PATH="$HOME/.local/bin:$PATH"
 
 IN_DEV
 
+echo "install Codex as $DEV_USER"
+$MNGR exec "$CONTAINER_NAME" \
+    -- su -l "$DEV_USER" -c 'bash -s' <<'IN_DEV'
+
+set -e
+
+export PATH="$HOME/.local/bin:$PATH"
+
+if command -v npm > /dev/null 2>&1; then
+    npm install -g @openai/codex
+else
+    echo "npm is not installed; skipping Codex installation"
+fi
+
+IN_DEV
+
 echo "configure shared directory permissions"
 
 # Make existing files in the shared directory belong to the host/dev user.

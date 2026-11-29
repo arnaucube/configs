@@ -244,9 +244,10 @@ nmap <leader>gl :call CopyGitLink()<CR>
 vmap <leader>gl :call CopyGitLink(1)<CR>
 
 "" sage syntax
-augroup filetypedetect
-  au! BufRead,BufNewFile *.sage,*.spyx,*.pyx setfiletype python
-augroup END
+" augroup filetypedetect
+"   au! BufRead,BufNewFile *.sage,*.spyx,*.pyx setfiletype python
+" augroup END
+autocmd BufRead,BufNewFile *.sage set filetype=python
 
 "" wat (wasm) syntax
 autocmd BufNewFile,BufReadPost *.wat setlocal filetype=wast
