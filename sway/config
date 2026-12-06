@@ -285,4 +285,6 @@ exec --no-startup-id ~/.config/sway/battery-warning.sh
 # systemctl --user restart xdg-desktop-portal
 # systemctl --user restart xdg-desktop-portal-wlr
 
+bindsym $mod+Shift+n exec sh -c 'old=$(swaymsg -t get_workspaces | jq -r ".[] | select(.focused).name"); number=$(echo "$old" | cut -d: -f1); new=$(printf "" | bemenu -p "Workspace name:"); [ -n "$new" ] && swaymsg rename workspace "$old" to "$number: $new"'
+
 include /etc/sway/config.d/*
